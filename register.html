@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create an Account — ZIVARA Fine Accessories</title>
+  <meta name="description" content="Register with ZIVARA to receive exclusive private sales, early access to new collections, and express checkout." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <aside class="announcement-bar" aria-label="Special Offers">
+    <div class="container">
+      ✨ <span>Complimentary Shipping Across India on Orders Over ₹999</span> | Code: <span class="highlight">ELEGANCE10</span>
+    </div>
+  </aside>
+
+  <!-- NAVBAR HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-wrapper" aria-label="Main Navigation">
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <a href="index.html" class="brand-logo">
+          <span class="logo-sparkle">✦</span>
+          <span>ZIVARA</span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="shop.html?category=Earrings" class="nav-link">Earrings</a></li>
+          <li><a href="shop.html?category=Necklaces" class="nav-link">Necklaces</a></li>
+          <li><a href="shop.html?category=Handbags" class="nav-link">Handbags</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-action-btn open-search-modal" title="Search accessories">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+
+          <a href="login.html" class="nav-action-btn user-nav-link" title="My Account" style="background-color: var(--gold-soft); color: var(--primary-gold-dark);">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </a>
+
+          <a href="wishlist.html" class="nav-action-btn" title="Saved Wishlist">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="nav-badge wishlist-count-badge" style="display: none;">0</span>
+          </a>
+
+          <a href="cart.html" class="nav-action-btn" title="Shopping Bag">
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path></svg>
+            <span class="nav-badge cart-count-badge" style="display: none;">0</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay"></div>
+  <aside class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-logo" style="font-size: 1.5rem;">
+          <span class="logo-sparkle">✦</span> ZIVARA
+        </a>
+        <button class="mobile-nav-close" style="font-size: 1.8rem; color: var(--text-muted);">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="wishlist.html">My Wishlist</a>
+        <a href="cart.html">Shopping Bag</a>
+        <a href="about.html">About ZIVARA</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div style="border-top: 1px solid var(--border-light); padding-top: 20px;">
+      <a href="login.html" class="btn btn-outline btn-block btn-sm">Sign In / Account</a>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal">
+    <button class="search-modal-close" aria-label="Close search">&times;</button>
+    <div class="search-modal-content">
+      <div class="search-input-wrap">
+        <input type="text" id="modalSearchInput" placeholder="Search earrings, pearls, rings, handbags..." />
+      </div>
+      <div id="modalSearchResults" class="search-results-preview"></div>
+    </div>
+  </div>
+
+  <main>
+    <div class="auth-page-wrap">
+      <div class="auth-card" style="max-width: 520px;">
+        <div class="brand-mark">✦ ZIVARA</div>
+        <h2>Create an Account</h2>
+        <p class="subtitle">Join our client circle and receive 10% off your first luxury order</p>
+
+        <!-- Demonstration Notice Banner -->
+        <div class="demo-credentials-box">
+          <strong>Frontend Demonstration Mode:</strong><br />
+          No sensitive credentials or real passwords are stored in databases or transmitted to servers.
+        </div>
+
+        <form id="registerForm" novalidate>
+          <div class="form-group text-left">
+            <label for="regFullName">Full Name *</label>
+            <input type="text" id="regFullName" class="form-control" placeholder="Eleanor Vance" required />
+            <span class="form-error-msg">Please enter your full legal or display name.</span>
+          </div>
+
+          <div class="form-grid-2 text-left">
+            <div class="form-group">
+              <label for="regEmail">Email Address *</label>
+              <input type="email" id="regEmail" class="form-control" placeholder="eleanor@example.com" required />
+              <span class="form-error-msg">Valid email is required.</span>
+            </div>
+            <div class="form-group">
+              <label for="regPhone">Phone Number *</label>
+              <input type="tel" id="regPhone" class="form-control" placeholder="+1 (555) 019-2834" required />
+              <span class="form-error-msg">Phone number is required.</span>
+            </div>
+          </div>
+
+          <div class="form-grid-2 text-left">
+            <div class="form-group">
+              <label for="regPassword">Password *</label>
+              <div class="password-input-wrap">
+                <input type="password" id="regPassword" class="form-control" placeholder="••••••••" required />
+                <button type="button" class="password-toggle-btn" id="toggleRegPasswordBtn">Show</button>
+              </div>
+              <span class="form-error-msg">Minimum 6 characters.</span>
+            </div>
+            <div class="form-group">
+              <label for="regConfirmPassword">Confirm Password *</label>
+              <input type="password" id="regConfirmPassword" class="form-control" placeholder="••••••••" required />
+              <span class="form-error-msg">Passwords must match.</span>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 24px; font-size: 0.82rem; text-align: left;">
+            <label style="display: flex; align-items: start; gap: 8px; cursor: pointer;">
+              <input type="checkbox" id="termsAgree" required style="accent-color: var(--primary-gold); margin-top: 3px;" />
+              <span>I agree to the ZIVARA <a href="#" onclick="alert('Sample Terms of Service for demonstration purposes.'); return false;" style="text-decoration: underline; color: var(--primary-gold-dark);">Terms & Conditions</a> and subscribe to collection previews.</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg">
+            Create My Account &rarr;
+          </button>
+        </form>
+
+        <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border-light); font-size: 0.9rem;">
+          Already have an account? <a href="login.html" style="color: var(--primary-gold-dark); font-weight: 600; text-decoration: underline;">Sign In here</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container text-center" style="padding-top: 40px;">
+      <p style="font-size: 0.85rem; color: #6B7280;">&copy; 2026 ZIVARA Luxury Accessories. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+
+  <!-- Register Page Controller -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Toggle password
+      const passField = document.getElementById("regPassword");
+      const toggleBtn = document.getElementById("toggleRegPasswordBtn");
+
+      if (toggleBtn && passField) {
+        toggleBtn.addEventListener("click", () => {
+          if (passField.type === "password") {
+            passField.type = "text";
+            toggleBtn.textContent = "Hide";
+          } else {
+            passField.type = "password";
+            toggleBtn.textContent = "Show";
+          }
+        });
+      }
+
+      // Handle register form submission
+      const form = document.getElementById("registerForm");
+      if (form) {
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+
+          const nameField = document.getElementById("regFullName");
+          const emailField = document.getElementById("regEmail");
+          const phoneField = document.getElementById("regPhone");
+          const confirmField = document.getElementById("regConfirmPassword");
+          const termsField = document.getElementById("termsAgree");
+
+          let isValid = true;
+
+          // Name validation
+          if (!nameField.value || nameField.value.trim().length < 2) {
+            nameField.classList.add("error");
+            isValid = false;
+          } else {
+            nameField.classList.remove("error");
+          }
+
+          // Email validation
+          if (!emailField.value || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailField.value.trim())) {
+            emailField.classList.add("error");
+            isValid = false;
+          } else {
+            emailField.classList.remove("error");
+          }
+
+          // Phone validation
+          if (!phoneField.value || !/^[0-9+\-\s()]{7,15}$/.test(phoneField.value.trim())) {
+            phoneField.classList.add("error");
+            isValid = false;
+          } else {
+            phoneField.classList.remove("error");
+          }
+
+          // Password validation
+          if (!passField.value || passField.value.length < 6) {
+            passField.classList.add("error");
+            isValid = false;
+          } else {
+            passField.classList.remove("error");
+          }
+
+          // Confirm password match
+          if (passField.value !== confirmField.value) {
+            confirmField.classList.add("error");
+            isValid = false;
+          } else {
+            confirmField.classList.remove("error");
+          }
+
+          // Terms check
+          if (!termsField.checked) {
+            alert("Please check the box to agree to the Terms & Conditions.");
+            isValid = false;
+          }
+
+          if (!isValid) return;
+
+          // Save demonstration profile
+          const demoUser = {
+            name: nameField.value.trim(),
+            email: emailField.value.trim(),
+            phone: phoneField.value.trim(),
+            registeredAt: new Date().toISOString()
+          };
+          localStorage.setItem("zivara_user", JSON.stringify(demoUser));
+
+          showToast("Account Created!", "Welcome to ZIVARA! Redirecting to sign in...", "success");
+
+          setTimeout(() => {
+            window.location.href = "login.html";
+          }, 1400);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

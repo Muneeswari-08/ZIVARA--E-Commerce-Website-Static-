@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZIVARA — Luxury Fashion Accessories & Fine Jewelry</title>
+  <meta name="description" content="Discover modern elegance with ZIVARA. Handcrafted jewelry, fine earrings, necklaces, rings, designer handbags, sunglasses, and hair accessories." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 1. ANNOUNCEMENT TOP BAR -->
+  <aside class="announcement-bar" aria-label="Special Offers">
+    <div class="container">
+      ✨ <span>Complimentary Shipping Across India on Orders Over ₹999</span> | Use code <span class="highlight">ELEGANCE10</span> for 10% off your first order!
+    </div>
+  </aside>
+
+  <!-- 2. NAVIGATION BAR -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-wrapper" aria-label="Main Navigation">
+        <!-- Mobile Hamburger -->
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Brand Logo -->
+        <a href="index.html" class="brand-logo">
+          <span class="logo-sparkle">✦</span>
+          <span>ZIVARA</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="shop.html?category=Earrings" class="nav-link">Earrings</a></li>
+          <li><a href="shop.html?category=Necklaces" class="nav-link">Necklaces</a></li>
+          <li><a href="shop.html?category=Handbags" class="nav-link">Handbags</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Header Actions -->
+        <div class="nav-actions">
+          <!-- Search -->
+          <button class="nav-action-btn open-search-modal" title="Search accessories">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+
+          <!-- User Account -->
+          <a href="login.html" class="nav-action-btn user-nav-link" title="My Account">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </a>
+
+          <!-- Wishlist -->
+          <a href="wishlist.html" class="nav-action-btn" title="Saved Wishlist">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="nav-badge wishlist-count-badge" style="display: none;">0</span>
+          </a>
+
+          <!-- Shopping Cart -->
+          <a href="cart.html" class="nav-action-btn" title="Shopping Bag">
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path></svg>
+            <span class="nav-badge cart-count-badge" style="display: none;">0</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay"></div>
+  <aside class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-logo" style="font-size: 1.5rem;">
+          <span class="logo-sparkle">✦</span> ZIVARA
+        </a>
+        <button class="mobile-nav-close" style="font-size: 1.8rem; color: var(--text-muted);">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="shop.html?category=Earrings">Earrings</a>
+        <a href="shop.html?category=Necklaces">Necklaces</a>
+        <a href="shop.html?category=Rings">Rings</a>
+        <a href="shop.html?category=Bracelets">Bracelets</a>
+        <a href="shop.html?category=Handbags">Handbags</a>
+        <a href="wishlist.html">My Wishlist</a>
+        <a href="cart.html">Shopping Bag</a>
+        <a href="about.html">About ZIVARA</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div style="border-top: 1px solid var(--border-light); padding-top: 20px;">
+      <a href="login.html" class="btn btn-outline btn-block btn-sm" style="margin-bottom: 10px;">Sign In / Account</a>
+      <p style="font-size: 0.75rem; color: var(--text-muted); text-align: center;">Curated luxury accessories crafted with grace.</p>
+    </div>
+  </aside>
+
+  <!-- Search Overlay Modal -->
+  <div class="search-modal">
+    <button class="search-modal-close" aria-label="Close search">&times;</button>
+    <div class="search-modal-content">
+      <div class="search-input-wrap">
+        <input type="text" id="modalSearchInput" placeholder="Search earrings, pearls, rings, handbags..." />
+        <span class="search-submit-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </span>
+      </div>
+      <div class="search-suggestions">
+        <span>Popular Searches:</span>
+        <button class="search-tag" data-category="Earrings">Baroque Pearls</button>
+        <button class="search-tag" data-category="Necklaces">Gold Chokers</button>
+        <button class="search-tag" data-category="Rings">Opal Solitaire</button>
+        <button class="search-tag" data-category="Handbags">Woven Bags</button>
+        <button class="search-tag" data-category="Hair Bands">Velvet Headbands</button>
+      </div>
+      <div id="modalSearchResults" class="search-results-preview"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 3. HERO BANNER -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <span class="hero-tagline">✨ The 2026 Haute Accessories Collection</span>
+            <h1 class="hero-title">
+              Discover Your <br />
+              <span class="italic-accent">Everyday Elegance</span>
+            </h1>
+            <p class="hero-description">
+              Curated fine jewelry, luminous pearls, sculpted hairpieces, and timeless handbags designed to effortlessly celebrate feminine grace in every moment.
+            </p>
+            <div class="hero-cta-group">
+              <a href="shop.html" class="btn btn-primary btn-lg">
+                Shop the Collection &rarr;
+              </a>
+              <a href="#featuredCategories" class="btn btn-outline btn-lg">
+                Explore Categories
+              </a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-image-card">
+              <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="ZIVARA Luxury Fine Jewelry" onerror="handleImageError(this, 'ZIVARA Collection', 'Jewelry')" />
+            </div>
+            <div class="hero-floating-badge">
+              <div class="badge-icon">✦</div>
+              <div class="badge-text">
+                <h5>18K Gold Vermeil & Pearls</h5>
+                <p>100% Hypoallergenic & Ethical</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED CATEGORIES SECTION -->
+    <section id="featuredCategories" class="section-spacing">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Curated Collections</span>
+          <h2 class="section-title">Explore by Category</h2>
+          <p class="section-subtitle">Discover handcrafted accents created to effortlessly layer and elevate your signature aesthetic.</p>
+        </div>
+
+        <div class="categories-grid" id="homeCategoriesGrid">
+          <!-- Dynamically populated or curated cards -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BEST SELLERS SECTION -->
+    <section class="section-spacing" style="background-color: #FFFDF9; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Most Adored</span>
+          <h2 class="section-title">Our Best Sellers</h2>
+          <p class="section-subtitle">The iconic essentials our global clientele falls in love with time and time again.</p>
+        </div>
+
+        <div class="products-grid" id="homeBestSellersGrid">
+          <!-- Dynamically populated via script -->
+        </div>
+
+        <div class="text-center" style="margin-top: 48px;">
+          <a href="shop.html" class="btn btn-outline btn-lg">View All 44+ Accessories &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SPECIAL OFFERS / PROMOTIONAL BANNER -->
+    <section class="section-spacing">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-banner-grid">
+            <div class="promo-banner-content">
+              <span class="promo-eyebrow">Seasonal Special Privilege</span>
+              <h2 class="promo-title">The Blossom Collection <br />Up to 30% Off</h2>
+              <p class="promo-desc">
+                Elevate your everyday wardrobe with our bespoke baroque pearl necklaces and sculpted earrings. Limited edition pieces crafted in delicate batches.
+              </p>
+              <div class="promo-code-pill">
+                <span>Use code at checkout:</span>
+                <strong>ELEGANCE10</strong>
+              </div>
+              <div>
+                <a href="shop.html" class="btn btn-primary btn-lg" style="background: var(--gold-accent); color: #2D2721;">Claim Your Privilege &rarr;</a>
+              </div>
+            </div>
+            <div class="promo-banner-img">
+              <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80" alt="Special Offer Jewelry" onerror="handleImageError(this, 'Blossom Set', 'Necklaces')" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. NEW ARRIVALS SECTION -->
+    <section class="section-spacing">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Just Landed</span>
+          <h2 class="section-title">New Arrivals</h2>
+          <p class="section-subtitle">Fresh silhouettes, innovative textures, and radiant gemstone accents just introduced to the atelier.</p>
+        </div>
+
+        <div class="products-grid" id="homeNewArrivalsGrid">
+          <!-- Dynamically populated via script -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. WHY SHOP WITH US SECTION -->
+    <section class="section-spacing" style="background-color: #FFFDF9; border-top: 1px solid var(--border-light);">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">The ZIVARA Standard</span>
+          <h2 class="section-title">Why Discerning Shoppers Choose Us</h2>
+          <p class="section-subtitle">Uncompromising standards in design, materials, and boutique client experiences.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon-wrap">
+              <svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            </div>
+            <h4>Complimentary Shipping</h4>
+            <p>Free tracked insured delivery across India on all orders over ₹999 with doorstep delivery.</p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon-wrap">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <h4>Artisanal Craftsmanship</h4>
+            <p>Recycled precious metals, ethical laboratory-certified gems, and hand-finished details.</p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+            </div>
+            <h4>30-Day Easy Returns</h4>
+            <p>Try your pieces in the comfort of your home. Hassle-free exchanges and seamless returns.</p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon-wrap">
+              <svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
+            </div>
+            <h4>Signature Gift Packaging</h4>
+            <p>Every order arrives nestled in our custom embossed cream keepsake box with ribbon tie.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CUSTOMER REVIEWS SECTION -->
+    <section class="section-spacing">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Client Whispers</span>
+          <h2 class="section-title">Loved by Thousands of Women</h2>
+          <p class="section-subtitle">Real experiences shared by clients who wear ZIVARA every single day.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="star-icons" style="margin-bottom: 16px;">
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-quote">
+              "The Aurelia Pearl Drops are breathtaking. The lustre on the freshwater baroque pearls is radiant and the weight is delightfully feather-light on the ears. I receive compliments every time I wear them!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Eleanor Vance" />
+              </div>
+              <div class="author-info">
+                <h5>Eleanor Vance</h5>
+                <span>Verified Buyer • London, UK</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="star-icons" style="margin-bottom: 16px;">
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-quote">
+              "I purchased the Elysian Layered Coin set and the Palermo Woven Handbag. The presentation and gift box packaging felt like unboxing a bespoke luxury atelier in Milan. Truly extraordinary."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=150&q=80" alt="Sophia Lin" />
+              </div>
+              <div class="author-info">
+                <h5>Sophia Lin</h5>
+                <span>Verified Buyer • New York, USA</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="star-icons" style="margin-bottom: 16px;">
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-quote">
+              "The Mulberry Silk Scrunchies and Blair Velvet Headband are so comfortable! Absolutely no pinching or headaches, and my curls stay smooth without any frizz. ZIVARA is now my go-to gift boutique."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Chloe Moreau" />
+              </div>
+              <div class="author-info">
+                <h5>Chloe Moreau</h5>
+                <span>Verified Buyer • Paris, France</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. NEWSLETTER SUBSCRIPTION -->
+    <section class="section-spacing" style="padding-top: 0;">
+      <div class="container">
+        <div class="newsletter-card">
+          <span class="section-eyebrow">Join the Sisterhood</span>
+          <h2 style="font-size: 2.2rem; margin-bottom: 12px;">Step into the World of ZIVARA</h2>
+          <p style="color: var(--text-muted); max-width: 520px; margin: 0 auto;">
+            Subscribe to receive private previews of new collections, editorial styling guides, and an exclusive 10% welcome privilege code.
+          </p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address..." required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p style="font-size: 0.75rem; color: var(--text-light); margin-top: 14px;">We honor your privacy. Unsubscribe seamlessly at any time.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. PROFESSIONAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color: #FFFFFF; margin-bottom: 16px;">
+            <span class="logo-sparkle">✦</span> ZIVARA
+          </a>
+          <p>
+            A tribute to modern femininity and timeless adornment. We design elevated accessories that effortlessly transition from sunrise espresso to evening celebrations.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Pinterest">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 12c0 2 1.5 4 4 4s4-2 4-4-1.5-4-4-4c-1 0-2 .5-2.5 1.5L9 18"></path></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Boutique Collections</h4>
+          <div class="footer-links">
+            <a href="shop.html?category=Earrings">Earrings & Drops</a>
+            <a href="shop.html?category=Necklaces">Necklaces & Chokers</a>
+            <a href="shop.html?category=Rings">Stacking Rings</a>
+            <a href="shop.html?category=Bracelets">Bangles & Chains</a>
+            <a href="shop.html?category=Handbags">Designer Handbags</a>
+            <a href="shop.html?category=Hair Clips">Artisanal Hair Clips</a>
+            <a href="shop.html">View All 11 Categories</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Concierge</h4>
+          <div class="footer-links">
+            <a href="about.html">Our Atelier Story</a>
+            <a href="contact.html">Contact & Boutique</a>
+            <a href="contact.html#faq">Shipping & Deliveries</a>
+            <a href="contact.html#faq">Returns & Exchanges</a>
+            <a href="wishlist.html">My Wishlist</a>
+            <a href="cart.html">View Shopping Bag</a>
+            <a href="login.html">Member Account</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Flagship Atelier</h4>
+          <p style="font-size: 0.9rem; color: #9CA3AF; line-height: 1.7; margin-bottom: 14px;">
+            742 Fifth Avenue, Luxury Quarter<br />
+            New York, NY 10022<br />
+            concierge@zivara-accessories.com<br />
+            +1 (800) 492-8272
+          </p>
+          <p style="font-size: 0.82rem; color: #6B7280;">Monday &ndash; Saturday: 10:00 AM &ndash; 7:00 PM EST</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ZIVARA Luxury Accessories. All Rights Reserved. Crafted with grace.</p>
+        <div class="payment-badges">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Amex</span>
+          <span class="payment-badge">Apple Pay</span>
+          <span class="payment-badge">PayPal</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+
+  <!-- Homepage Dynamic Populator Script -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Render Featured Categories
+      const categoriesContainer = document.getElementById("homeCategoriesGrid");
+      if (categoriesContainer && typeof CATEGORIES !== "undefined") {
+        const categoryThumbs = {
+          "Earrings": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=300&q=80",
+          "Necklaces": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=300&q=80",
+          "Rings": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=300&q=80",
+          "Bracelets": "https://images.unsplash.com/photo-1611591475152-4735d3315d4b?auto=format&fit=crop&w=300&q=80",
+          "Anklets": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=300&q=80",
+          "Hair Clips": "https://images.unsplash.com/photo-1590439471364-192aa70c0b53?auto=format&fit=crop&w=300&q=80",
+          "Hair Bands": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=300&q=80",
+          "Scrunchies": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=300&q=80",
+          "Handbags": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=300&q=80",
+          "Sunglasses": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=300&q=80",
+          "Brooches": "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=300&q=80"
+        };
+
+        categoriesContainer.innerHTML = CATEGORIES.map(cat => {
+          const count = PRODUCTS_DATA.filter(p => p.category === cat).length;
+          const imgUrl = categoryThumbs[cat] || "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=300&q=80";
+          return `
+            <a href="shop.html?category=${encodeURIComponent(cat)}" class="category-card">
+              <div class="category-thumb">
+                <img src="${imgUrl}" alt="${cat}" onerror="handleImageError(this, '${cat}', '${cat}')" loading="lazy" />
+              </div>
+              <h4 class="category-name">${cat}</h4>
+              <span class="category-count">${count} Pieces</span>
+            </a>
+          `;
+        }).join("");
+      }
+
+      // 2. Render Best Sellers
+      const bestSellersContainer = document.getElementById("homeBestSellersGrid");
+      if (bestSellersContainer && typeof getBestSellers === "function") {
+        const bestSellers = getBestSellers(4);
+        bestSellersContainer.innerHTML = bestSellers.map(p => createProductCardHtml(p)).join("");
+      }
+
+      // 3. Render New Arrivals
+      const newArrivalsContainer = document.getElementById("homeNewArrivalsGrid");
+      if (newArrivalsContainer && typeof getNewArrivals === "function") {
+        const newArrivals = getNewArrivals(4);
+        newArrivalsContainer.innerHTML = newArrivals.map(p => createProductCardHtml(p)).join("");
+      }
+    });
+  </script>
+</body>
+</html>

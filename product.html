@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — ZIVARA Fine Accessories</title>
+  <meta name="description" content="View handcrafted accessory details, materials, specifications, and styling inspiration." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <aside class="announcement-bar" aria-label="Special Offers">
+    <div class="container">
+      ✨ <span>Complimentary Shipping Across India on Orders Over ₹999</span> | Code: <span class="highlight">ELEGANCE10</span>
+    </div>
+  </aside>
+
+  <!-- NAVBAR HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-wrapper" aria-label="Main Navigation">
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <a href="index.html" class="brand-logo">
+          <span class="logo-sparkle">✦</span>
+          <span>ZIVARA</span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="shop.html?category=Earrings" class="nav-link">Earrings</a></li>
+          <li><a href="shop.html?category=Necklaces" class="nav-link">Necklaces</a></li>
+          <li><a href="shop.html?category=Handbags" class="nav-link">Handbags</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-action-btn open-search-modal" title="Search accessories">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+
+          <a href="login.html" class="nav-action-btn user-nav-link" title="My Account">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </a>
+
+          <a href="wishlist.html" class="nav-action-btn" title="Saved Wishlist">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="nav-badge wishlist-count-badge" style="display: none;">0</span>
+          </a>
+
+          <a href="cart.html" class="nav-action-btn" title="Shopping Bag">
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path></svg>
+            <span class="nav-badge cart-count-badge" style="display: none;">0</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay"></div>
+  <aside class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-logo" style="font-size: 1.5rem;">
+          <span class="logo-sparkle">✦</span> ZIVARA
+        </a>
+        <button class="mobile-nav-close" style="font-size: 1.8rem; color: var(--text-muted);">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="shop.html?category=Earrings">Earrings</a>
+        <a href="shop.html?category=Necklaces">Necklaces</a>
+        <a href="shop.html?category=Rings">Rings</a>
+        <a href="shop.html?category=Bracelets">Bracelets</a>
+        <a href="shop.html?category=Handbags">Handbags</a>
+        <a href="wishlist.html">My Wishlist</a>
+        <a href="cart.html">Shopping Bag</a>
+        <a href="about.html">About ZIVARA</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div style="border-top: 1px solid var(--border-light); padding-top: 20px;">
+      <a href="login.html" class="btn btn-outline btn-block btn-sm" style="margin-bottom: 10px;">Sign In / Account</a>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal">
+    <button class="search-modal-close" aria-label="Close search">&times;</button>
+    <div class="search-modal-content">
+      <div class="search-input-wrap">
+        <input type="text" id="modalSearchInput" placeholder="Search earrings, pearls, rings, handbags..." />
+        <span class="search-submit-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </span>
+      </div>
+      <div class="search-suggestions">
+        <span>Popular Searches:</span>
+        <button class="search-tag" data-category="Earrings">Baroque Pearls</button>
+        <button class="search-tag" data-category="Necklaces">Gold Chokers</button>
+        <button class="search-tag" data-category="Rings">Opal Solitaire</button>
+      </div>
+      <div id="modalSearchResults" class="search-results-preview"></div>
+    </div>
+  </div>
+
+  <main>
+    <div class="container product-detail-wrap">
+      <!-- Breadcrumb Navigation -->
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb" id="productBreadcrumb">
+        <a href="index.html">Home</a>
+        <span>&rsaquo;</span>
+        <a href="shop.html">Shop</a>
+        <span>&rsaquo;</span>
+        <span id="breadcrumbCategory">Category</span>
+        <span>&rsaquo;</span>
+        <span id="breadcrumbTitle" style="color: var(--text-primary); font-weight: 600;">Product</span>
+      </nav>
+
+      <!-- Main Product View Split -->
+      <div class="product-detail-grid" id="productMainView">
+        <!-- Populated via script -->
+      </div>
+
+      <!-- Product Information Tabs -->
+      <div class="product-detail-tabs">
+        <div class="tab-nav">
+          <button class="tab-btn active" data-tab="tabDescription">Description & Story</button>
+          <button class="tab-btn" data-tab="tabSpecs">Materials & Dimensions</button>
+          <button class="tab-btn" data-tab="tabCare">Care Guide</button>
+          <button class="tab-btn" data-tab="tabShipping">Complimentary Shipping & Returns</button>
+        </div>
+
+        <div id="tabDescription" class="tab-content active">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div id="tabSpecs" class="tab-content">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div id="tabCare" class="tab-content">
+          <p>Every ZIVARA creation is made with precious materials designed to last generations with mindful care:</p>
+          <ul style="list-style: disc; padding-left: 20px; margin-top: 10px; line-height: 1.8;">
+            <li>Store each piece in your complimentary velvet ZIVARA pouch or jewel box away from abrasive surfaces.</li>
+            <li>Apply lotions, body sprays, hairsprays, and perfumes prior to putting on jewelry and accessories.</li>
+            <li>For gold vermeil, sterling silver, and brass, gently wipe with a dry microfiber polishing cloth after wear.</li>
+            <li>Avoid submerging organic pearls or delicate handwoven materials in hot water or chlorinated pools.</li>
+          </ul>
+        </div>
+
+        <div id="tabShipping" class="tab-content">
+          <p>We pride ourselves on an effortless luxury shopping and delivery experience:</p>
+          <ul style="list-style: disc; padding-left: 20px; margin-top: 10px; line-height: 1.8;">
+            <li><strong>Complimentary Shipping Across India</strong> on all orders over ₹999. Orders below ₹999 incur a nominal ₹99 delivery fee.</li>
+            <li>Orders are carefully inspected, hand-packed in our signature embossed cream gift boxes, and dispatched within 24 to 48 hours.</li>
+            <li><strong>30-Day Happiness Guarantee:</strong> If you are not completely enchanted with your purchase, return it in original unworn condition within 30 days for a full refund or exchange.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Related Products Section -->
+      <div class="section-spacing" style="padding-bottom: 0;">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Harmonious Pairings</span>
+          <h2 class="section-title">Complete Your Look</h2>
+          <p class="section-subtitle">Complementary accessories handpicked from the same collection.</p>
+        </div>
+
+        <div class="products-grid" id="relatedProductsGrid">
+          <!-- Populated via script -->
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color: #FFFFFF; margin-bottom: 16px;">
+            <span class="logo-sparkle">✦</span> ZIVARA
+          </a>
+          <p>
+            A tribute to modern femininity and timeless adornment. Elevated accessories that effortlessly transition from sunrise espresso to evening celebrations.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Boutique Categories</h4>
+          <div class="footer-links">
+            <a href="shop.html?category=Earrings">Earrings</a>
+            <a href="shop.html?category=Necklaces">Necklaces</a>
+            <a href="shop.html?category=Rings">Rings</a>
+            <a href="shop.html?category=Bracelets">Bracelets</a>
+            <a href="shop.html?category=Handbags">Handbags</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Concierge</h4>
+          <div class="footer-links">
+            <a href="about.html">About ZIVARA</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="wishlist.html">My Wishlist</a>
+            <a href="cart.html">View Shopping Bag</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Flagship Atelier</h4>
+          <p style="font-size: 0.9rem; color: #9CA3AF; line-height: 1.7; margin-bottom: 14px;">
+            742 Fifth Avenue, Luxury Quarter<br />
+            New York, NY 10022<br />
+            concierge@zivara-accessories.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ZIVARA Luxury Accessories. All Rights Reserved.</p>
+        <div class="payment-badges">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+
+  <!-- Product Details Dynamic Loader Script -->
+  <script>
+    let currentProduct = null;
+    let selectedColor = null;
+    let selectedQuantity = 1;
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Get Product ID from URL ?id=X
+      const urlParams = new URLSearchParams(window.location.search);
+      const productId = urlParams.get("id") || 1; // Default to ID 1 if unspecified
+
+      if (typeof getProductById === "function") {
+        currentProduct = getProductById(productId);
+      }
+
+      if (!currentProduct) {
+        document.getElementById("productMainView").innerHTML = `
+          <div style="grid-column: 1/-1; text-align: center; padding: 80px 20px;">
+            <h2>Product Not Found</h2>
+            <p style="color: var(--text-muted); margin: 12px 0 24px 0;">The requested accessory could not be found or may have been retired from the catalogue.</p>
+            <a href="shop.html" class="btn btn-primary">Return to Catalogue &rarr;</a>
+          </div>
+        `;
+        return;
+      }
+
+      // Default color variant
+      if (currentProduct.colors && currentProduct.colors.length > 0) {
+        selectedColor = currentProduct.colors[0].name;
+      }
+
+      // Update Page Title and Breadcrumb
+      document.title = `${currentProduct.name} — ZIVARA Fine Accessories`;
+      document.getElementById("breadcrumbCategory").innerHTML = `<a href="shop.html?category=${encodeURIComponent(currentProduct.category)}">${currentProduct.category}</a>`;
+      document.getElementById("breadcrumbTitle").textContent = currentProduct.name;
+
+      // Render Product Layout
+      renderProductLayout();
+
+      // Setup Tab Switcher
+      setupTabSwitchers();
+
+      // Render Related Products
+      renderRelated();
+    });
+
+    function renderProductLayout() {
+      const container = document.getElementById("productMainView");
+      if (!container || !currentProduct) return;
+
+      const isWishlisted = typeof isInWishlist === "function" && isInWishlist(currentProduct.id);
+
+      // Star rating
+      let starsHtml = "";
+      for (let i = 0; i < 5; i++) {
+        starsHtml += `<svg width="18" height="18" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`;
+      }
+
+      // Color Swatches HTML
+      let colorSwatchesHtml = "";
+      if (currentProduct.colors && currentProduct.colors.length > 0) {
+        colorSwatchesHtml = `
+          <div class="variant-selector-wrap">
+            <div class="variant-label">
+              <span>Finish / Color: <strong id="activeColorDisplay" style="color: var(--text-primary);">${selectedColor}</strong></span>
+            </div>
+            <div class="color-swatches">
+              ${currentProduct.colors.map(col => `
+                <button 
+                  class="color-swatch-btn ${col.name === selectedColor ? 'active' : ''}" 
+                  style="background-color: ${col.hex};" 
+                  title="${col.name}" 
+                  onclick="selectProductColor('${col.name}', this)">
+                </button>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+
+      // Thumbnails HTML
+      let thumbsHtml = currentProduct.images.map((img, idx) => `
+        <div class="gallery-thumb-item ${idx === 0 ? 'active' : ''}" onclick="switchGalleryImage('${img}', this)">
+          <img src="${img}" alt="${currentProduct.name}" onerror="handleImageError(this, '${currentProduct.name}', '${currentProduct.category}')" />
+        </div>
+      `).join("");
+
+      container.innerHTML = `
+        <!-- Gallery Column -->
+        <div class="product-gallery">
+          <div class="gallery-main-view">
+            <img id="mainProductImage" src="${currentProduct.images[0]}" alt="${currentProduct.name}" onerror="handleImageError(this, '${currentProduct.name}', '${currentProduct.category}')" />
+          </div>
+          <div class="gallery-thumbs">
+            ${thumbsHtml}
+          </div>
+        </div>
+
+        <!-- Details Column -->
+        <div class="product-info-panel">
+          <span class="product-meta">${currentProduct.category} Collection</span>
+          <h1 class="product-page-title">${currentProduct.name}</h1>
+
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+            <div class="star-icons">${starsHtml}</div>
+            <span style="font-size: 0.88rem; font-weight: 600; color: var(--text-primary);">${currentProduct.rating.toFixed(1)}</span>
+            <span style="color: var(--text-muted); font-size: 0.82rem;">(${currentProduct.reviewsCount} verified reviews)</span>
+          </div>
+
+          <div class="product-price-large">
+            <span class="current">${typeof formatPrice === 'function' ? formatPrice(currentProduct.price) : '₹' + currentProduct.price}</span>
+            ${currentProduct.originalPrice ? `<span class="original">${typeof formatPrice === 'function' ? formatPrice(currentProduct.originalPrice) : '₹' + currentProduct.originalPrice}</span>` : ""}
+            ${currentProduct.originalPrice ? `<span class="badge badge-sale" style="font-size: 0.78rem;">Save ${typeof formatPrice === 'function' ? formatPrice(currentProduct.originalPrice - currentProduct.price) : '₹' + (currentProduct.originalPrice - currentProduct.price)}</span>` : ""}
+          </div>
+
+          <div>
+            <span class="stock-status-pill">
+              <span class="dot"></span> In Stock &ndash; Handcrafted & Ready to Ship
+            </span>
+          </div>
+
+          <p class="product-page-desc">${currentProduct.description}</p>
+
+          ${colorSwatchesHtml}
+
+          <!-- Quantity Picker & Add to Bag -->
+          <div class="product-actions-bar">
+            <div class="quantity-picker">
+              <button class="qty-btn" onclick="changeQuantity(-1)">&minus;</button>
+              <input type="text" id="productQuantityInput" class="qty-input" value="1" readonly />
+              <button class="qty-btn" onclick="changeQuantity(1)">&plus;</button>
+            </div>
+
+            <button class="btn btn-primary" style="flex: 1; height: 52px;" onclick="handleAddToCartClick()">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+              Add to Shopping Bag
+            </button>
+
+            <button id="detailWishlistBtn" class="action-btn-circle ${isWishlisted ? 'active' : ''}" style="width: 52px; height: 52px;" onclick="handleWishlistClick()" title="Save to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+
+          <!-- Value highlights -->
+          <div style="background: var(--cream-bg); border-radius: 12px; padding: 20px; border: 1px solid var(--border-light); display: grid; grid-template-columns: 1fr 1fr; gap: 16px; font-size: 0.85rem;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="color: var(--primary-gold-dark); font-size: 1.1rem;">✦</span>
+              <span>100% Certified Ethical Materials</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="color: var(--primary-gold-dark); font-size: 1.1rem;">✦</span>
+              <span>Free Shipping Across India Over ₹999</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="color: var(--primary-gold-dark); font-size: 1.1rem;">✦</span>
+              <span>Signature Keepsake Box Included</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span style="color: var(--primary-gold-dark); font-size: 1.1rem;">✦</span>
+              <span>30-Day Hassle-Free Returns</span>
+            </div>
+          </div>
+        </div>
+      `;
+
+      // Fill Tab Contents
+      document.getElementById("tabDescription").innerHTML = `
+        <p>${currentProduct.description}</p>
+        <p>Conceived by the ZIVARA Atelier, each piece represents hours of meticulous finishing, balancing effortless lightness with enduring heirloom quality.</p>
+      `;
+
+      document.getElementById("tabSpecs").innerHTML = `
+        <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+          <tr style="border-bottom: 1px solid var(--border-light);"><td style="padding: 10px 0; font-weight: 600; width: 35%;">Composition:</td><td style="padding: 10px 0; color: var(--text-secondary);">${currentProduct.details.material || "Precious Metal & Natural Elements"}</td></tr>
+          <tr style="border-bottom: 1px solid var(--border-light);"><td style="padding: 10px 0; font-weight: 600;">Dimensions:</td><td style="padding: 10px 0; color: var(--text-secondary);">${currentProduct.details.dimensions || "Bespoke sizing"}</td></tr>
+          <tr style="border-bottom: 1px solid var(--border-light);"><td style="padding: 10px 0; font-weight: 600;">Net Weight:</td><td style="padding: 10px 0; color: var(--text-secondary);">${currentProduct.details.weight || "Lightweight luxury"}</td></tr>
+          <tr style="border-bottom: 1px solid var(--border-light);"><td style="padding: 10px 0; font-weight: 600;">Closure / Fastening:</td><td style="padding: 10px 0; color: var(--text-secondary);">${currentProduct.details.closure || currentProduct.details.interior || currentProduct.details.hold || "Signature ZIVARA clasp"}</td></tr>
+        </table>
+      `;
+    }
+
+    function switchGalleryImage(url, thumbElem) {
+      const mainImg = document.getElementById("mainProductImage");
+      if (mainImg) mainImg.src = url;
+      document.querySelectorAll(".gallery-thumb-item").forEach(t => t.classList.remove("active"));
+      if (thumbElem) thumbElem.classList.add("active");
+    }
+
+    function selectProductColor(colorName, btnElem) {
+      selectedColor = colorName;
+      const display = document.getElementById("activeColorDisplay");
+      if (display) display.textContent = colorName;
+      document.querySelectorAll(".color-swatch-btn").forEach(b => b.classList.remove("active"));
+      if (btnElem) btnElem.classList.add("active");
+    }
+
+    function changeQuantity(delta) {
+      const input = document.getElementById("productQuantityInput");
+      if (!input) return;
+      let qty = parseInt(input.value, 10) || 1;
+      qty += delta;
+      if (qty < 1) qty = 1;
+      if (qty > 10) qty = 10;
+      input.value = qty;
+      selectedQuantity = qty;
+    }
+
+    function handleAddToCartClick() {
+      if (typeof addToCart === "function" && currentProduct) {
+        addToCart(currentProduct.id, selectedQuantity, selectedColor);
+      }
+    }
+
+    function handleWishlistClick() {
+      if (typeof toggleWishlist === "function" && currentProduct) {
+        toggleWishlist(currentProduct.id);
+        const btn = document.getElementById("detailWishlistBtn");
+        if (btn) {
+          if (isInWishlist(currentProduct.id)) {
+            btn.classList.add("active");
+          } else {
+            btn.classList.remove("active");
+          }
+        }
+      }
+    }
+
+    function setupTabSwitchers() {
+      const tabBtns = document.querySelectorAll(".tab-btn");
+      tabBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          tabBtns.forEach(b => b.classList.remove("active"));
+          document.querySelectorAll(".tab-content").forEach(c => c.classList.remove("active"));
+          
+          btn.classList.add("active");
+          const targetId = btn.getAttribute("data-tab");
+          const content = document.getElementById(targetId);
+          if (content) content.classList.add("active");
+        });
+      });
+    }
+
+    function renderRelated() {
+      const container = document.getElementById("relatedProductsGrid");
+      if (!container || !currentProduct || typeof getRelatedProducts !== "function") return;
+
+      const related = getRelatedProducts(currentProduct.id, currentProduct.category, 4);
+      if (related.length > 0) {
+        container.innerHTML = related.map(p => createProductCardHtml(p)).join("");
+      } else {
+        container.parentElement.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

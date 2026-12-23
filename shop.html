@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boutique Catalogue — ZIVARA Fine Accessories</title>
+  <meta name="description" content="Explore our full collection of 44+ handcrafted fashion accessories, earrings, necklaces, rings, bracelets, handbags, sunglasses, and hair ornaments." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <aside class="announcement-bar" aria-label="Special Offers">
+    <div class="container">
+      ✨ <span>Complimentary Shipping Across India on Orders Over ₹999</span> | Code: <span class="highlight">ELEGANCE10</span>
+    </div>
+  </aside>
+
+  <!-- NAVBAR HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-wrapper" aria-label="Main Navigation">
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <a href="index.html" class="brand-logo">
+          <span class="logo-sparkle">✦</span>
+          <span>ZIVARA</span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link active">Shop</a></li>
+          <li><a href="shop.html?category=Earrings" class="nav-link">Earrings</a></li>
+          <li><a href="shop.html?category=Necklaces" class="nav-link">Necklaces</a></li>
+          <li><a href="shop.html?category=Handbags" class="nav-link">Handbags</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-action-btn open-search-modal" title="Search accessories">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+
+          <a href="login.html" class="nav-action-btn user-nav-link" title="My Account">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </a>
+
+          <a href="wishlist.html" class="nav-action-btn" title="Saved Wishlist">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="nav-badge wishlist-count-badge" style="display: none;">0</span>
+          </a>
+
+          <a href="cart.html" class="nav-action-btn" title="Shopping Bag">
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path></svg>
+            <span class="nav-badge cart-count-badge" style="display: none;">0</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay"></div>
+  <aside class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-logo" style="font-size: 1.5rem;">
+          <span class="logo-sparkle">✦</span> ZIVARA
+        </a>
+        <button class="mobile-nav-close" style="font-size: 1.8rem; color: var(--text-muted);">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="shop.html?category=Earrings">Earrings</a>
+        <a href="shop.html?category=Necklaces">Necklaces</a>
+        <a href="shop.html?category=Rings">Rings</a>
+        <a href="shop.html?category=Bracelets">Bracelets</a>
+        <a href="shop.html?category=Handbags">Handbags</a>
+        <a href="wishlist.html">My Wishlist</a>
+        <a href="cart.html">Shopping Bag</a>
+        <a href="about.html">About ZIVARA</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div style="border-top: 1px solid var(--border-light); padding-top: 20px;">
+      <a href="login.html" class="btn btn-outline btn-block btn-sm" style="margin-bottom: 10px;">Sign In / Account</a>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal">
+    <button class="search-modal-close" aria-label="Close search">&times;</button>
+    <div class="search-modal-content">
+      <div class="search-input-wrap">
+        <input type="text" id="modalSearchInput" placeholder="Search earrings, pearls, rings, handbags..." />
+        <span class="search-submit-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </span>
+      </div>
+      <div class="search-suggestions">
+        <span>Popular Searches:</span>
+        <button class="search-tag" data-category="Earrings">Baroque Pearls</button>
+        <button class="search-tag" data-category="Necklaces">Gold Chokers</button>
+        <button class="search-tag" data-category="Rings">Opal Solitaire</button>
+        <button class="search-tag" data-category="Handbags">Woven Bags</button>
+      </div>
+      <div id="modalSearchResults" class="search-results-preview"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- SHOP HEADER BANNER -->
+    <section class="shop-header-banner">
+      <div class="container">
+        <span class="section-eyebrow">Haute Catalogue</span>
+        <h1 class="section-title" id="shopCatalogTitle">All Collections</h1>
+        <p class="section-subtitle">Exquisite accessories curated for daily adornment and celebratory moments.</p>
+      </div>
+    </section>
+
+    <!-- SHOP CONTAINER -->
+    <div class="container shop-page-wrap">
+      <div class="shop-layout">
+        
+        <!-- SIDEBAR FILTERS -->
+        <aside class="filter-sidebar" aria-label="Catalogue Filters">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <h3 style="font-size: 1.2rem;">Filters</h3>
+            <button id="clearFiltersBtn" style="font-size: 0.8rem; color: var(--primary-gold-dark); font-weight: 600; text-decoration: underline;">Clear All</button>
+          </div>
+
+          <!-- Live Search Filter -->
+          <div class="filter-group">
+            <h4 class="filter-title">Search Boutique</h4>
+            <div style="position: relative;">
+              <input type="text" id="shopSearchInput" class="form-control" placeholder="Search by name..." style="padding-right: 36px; border-radius: var(--radius-pill); font-size: 0.88rem;" />
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </div>
+          </div>
+
+          <!-- Category Filter -->
+          <div class="filter-group">
+            <h4 class="filter-title">Categories (11)</h4>
+            <div class="filter-categories-list" id="categoryFilterList">
+              <!-- Dynamically built via script -->
+            </div>
+          </div>
+
+          <!-- Price Range Filter -->
+          <div class="filter-group">
+            <h4 class="filter-title">Max Price</h4>
+            <div class="price-slider-wrap">
+              <input type="range" id="priceRangeInput" min="499" max="5000" step="100" value="5000" />
+              <div class="price-values">
+                <span>₹499</span>
+                <span id="priceRangeValue" style="color: var(--primary-gold-dark);">₹5,000</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Special Tags Filter -->
+          <div class="filter-group">
+            <h4 class="filter-title">Special Curations</h4>
+            <div style="display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem;">
+              <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                <input type="checkbox" id="filterSaleOnly" style="accent-color: var(--primary-gold);" />
+                <span>On Sale / Special Offer</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                <input type="checkbox" id="filterNewOnly" style="accent-color: var(--primary-gold);" />
+                <span>New Arrivals</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                <input type="checkbox" id="filterBestsellerOnly" style="accent-color: var(--primary-gold);" />
+                <span>Best Sellers</span>
+              </label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- PRODUCT CATALOGUE MAIN -->
+        <section aria-label="Products Grid">
+          <!-- Controls Bar -->
+          <div class="shop-controls-bar">
+            <div class="results-count" id="productCountDisplay">
+              Showing <strong>44</strong> products
+            </div>
+
+            <div class="sort-select-wrap">
+              <label for="sortSelect">Sort By:</label>
+              <select id="sortSelect" class="sort-select">
+                <option value="featured">Featured Curations</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+                <option value="name-asc">Alphabetical: A &ndash; Z</option>
+                <option value="name-desc">Alphabetical: Z &ndash; A</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Active Filter Tags -->
+          <div id="activeFilterTags" class="active-filter-tags"></div>
+
+          <!-- Product Grid -->
+          <div class="products-grid" id="shopProductsGrid" style="grid-template-columns: repeat(3, 1fr);">
+            <!-- Populated via script -->
+          </div>
+
+          <!-- Empty State -->
+          <div id="noResultsState" class="empty-state" style="display: none; background: #FFFFFF; border-radius: 12px; border: 1px solid var(--border-light);">
+            <div class="empty-state-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 8px;">No Accessories Found</h3>
+            <p style="color: var(--text-muted); margin-bottom: 20px;">We couldn't find any products matching your active filters.</p>
+            <button class="btn btn-primary" onclick="resetAllFilters()">Reset All Filters</button>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color: #FFFFFF; margin-bottom: 16px;">
+            <span class="logo-sparkle">✦</span> ZIVARA
+          </a>
+          <p>
+            A tribute to modern femininity and timeless adornment. Elevated accessories that effortlessly transition from sunrise espresso to evening celebrations.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Boutique Categories</h4>
+          <div class="footer-links">
+            <a href="shop.html?category=Earrings">Earrings</a>
+            <a href="shop.html?category=Necklaces">Necklaces</a>
+            <a href="shop.html?category=Rings">Rings</a>
+            <a href="shop.html?category=Bracelets">Bracelets</a>
+            <a href="shop.html?category=Handbags">Handbags</a>
+            <a href="shop.html?category=Sunglasses">Sunglasses</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Help & Concierge</h4>
+          <div class="footer-links">
+            <a href="about.html">About ZIVARA</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="wishlist.html">My Wishlist</a>
+            <a href="cart.html">View Shopping Bag</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Flagship Atelier</h4>
+          <p style="font-size: 0.9rem; color: #9CA3AF; line-height: 1.7; margin-bottom: 14px;">
+            742 Fifth Avenue, Luxury Quarter<br />
+            New York, NY 10022<br />
+            concierge@zivara-accessories.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ZIVARA Luxury Accessories. All Rights Reserved.</p>
+        <div class="payment-badges">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+
+  <!-- Shop Filtering & Sorting Controller -->
+  <script>
+    let activeCategory = "All";
+    let activeMaxPrice = 5000;
+    let activeSearch = "";
+    let activeSort = "featured";
+    let filterSaleOnly = false;
+    let filterNewOnly = false;
+    let filterBestsellerOnly = false;
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Check URL Parameters (e.g. ?category=Earrings or ?search=pearl)
+      const urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.has("category")) {
+        activeCategory = urlParams.get("category");
+      }
+      if (urlParams.has("search")) {
+        activeSearch = urlParams.get("search");
+        const searchInput = document.getElementById("shopSearchInput");
+        if (searchInput) searchInput.value = activeSearch;
+      }
+
+      // 2. Build Category Filter List
+      buildCategoryFilterList();
+
+      // 3. Setup event listeners
+      setupFilterListeners();
+
+      // 4. Initial Render
+      applyShopFilters();
+    });
+
+    function buildCategoryFilterList() {
+      const listContainer = document.getElementById("categoryFilterList");
+      if (!listContainer || typeof CATEGORIES === "undefined") return;
+
+      const totalAll = PRODUCTS_DATA.length;
+      let html = `
+        <div class="filter-category-item ${activeCategory === 'All' ? 'active' : ''}" onclick="selectCategory('All')">
+          <span>All Accessories</span>
+          <span class="item-count">${totalAll}</span>
+        </div>
+      `;
+
+      CATEGORIES.forEach(cat => {
+        const count = PRODUCTS_DATA.filter(p => p.category === cat).length;
+        html += `
+          <div class="filter-category-item ${activeCategory.toLowerCase() === cat.toLowerCase() ? 'active' : ''}" onclick="selectCategory('${cat}')">
+            <span>${cat}</span>
+            <span class="item-count">${count}</span>
+          </div>
+        `;
+      });
+
+      listContainer.innerHTML = html;
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      buildCategoryFilterList();
+      applyShopFilters();
+    }
+
+    function setupFilterListeners() {
+      // Search
+      const searchInput = document.getElementById("shopSearchInput");
+      if (searchInput) {
+        searchInput.addEventListener("input", (e) => {
+          activeSearch = e.target.value.trim();
+          applyShopFilters();
+        });
+      }
+
+      // Price slider
+      const priceSlider = document.getElementById("priceRangeInput");
+      const priceDisplay = document.getElementById("priceRangeValue");
+      if (priceSlider) {
+        priceSlider.addEventListener("input", (e) => {
+          activeMaxPrice = parseFloat(e.target.value);
+          if (priceDisplay) priceDisplay.textContent = typeof formatPrice === 'function' ? formatPrice(activeMaxPrice) : '₹' + activeMaxPrice;
+          applyShopFilters();
+        });
+      }
+
+      // Sort
+      const sortSelect = document.getElementById("sortSelect");
+      if (sortSelect) {
+        sortSelect.addEventListener("change", (e) => {
+          activeSort = e.target.value;
+          applyShopFilters();
+        });
+      }
+
+      // Checkboxes
+      const saleCheck = document.getElementById("filterSaleOnly");
+      if (saleCheck) saleCheck.addEventListener("change", (e) => { filterSaleOnly = e.target.checked; applyShopFilters(); });
+
+      const newCheck = document.getElementById("filterNewOnly");
+      if (newCheck) newCheck.addEventListener("change", (e) => { filterNewOnly = e.target.checked; applyShopFilters(); });
+
+      const bestCheck = document.getElementById("filterBestsellerOnly");
+      if (bestCheck) bestCheck.addEventListener("change", (e) => { filterBestsellerOnly = e.target.checked; applyShopFilters(); });
+
+      // Clear button
+      const clearBtn = document.getElementById("clearFiltersBtn");
+      if (clearBtn) clearBtn.addEventListener("click", resetAllFilters);
+    }
+
+    function resetAllFilters() {
+      activeCategory = "All";
+      activeMaxPrice = 5000;
+      activeSearch = "";
+      activeSort = "featured";
+      filterSaleOnly = false;
+      filterNewOnly = false;
+      filterBestsellerOnly = false;
+
+      const searchInput = document.getElementById("shopSearchInput");
+      if (searchInput) searchInput.value = "";
+
+      const priceSlider = document.getElementById("priceRangeInput");
+      const priceDisplay = document.getElementById("priceRangeValue");
+      if (priceSlider) {
+        priceSlider.value = 5000;
+        if (priceDisplay) priceDisplay.textContent = "₹5,000";
+      }
+
+      const sortSelect = document.getElementById("sortSelect");
+      if (sortSelect) sortSelect.value = "featured";
+
+      document.getElementById("filterSaleOnly").checked = false;
+      document.getElementById("filterNewOnly").checked = false;
+      document.getElementById("filterBestsellerOnly").checked = false;
+
+      buildCategoryFilterList();
+      applyShopFilters();
+    }
+
+    function applyShopFilters() {
+      let filtered = [...PRODUCTS_DATA];
+
+      // 1. Category
+      if (activeCategory !== "All") {
+        filtered = filtered.filter(p => p.category.toLowerCase() === activeCategory.toLowerCase());
+      }
+
+      // 2. Price
+      filtered = filtered.filter(p => p.price <= activeMaxPrice);
+
+      // 3. Search
+      if (activeSearch) {
+        const q = activeSearch.toLowerCase();
+        filtered = filtered.filter(p => 
+          p.name.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.description.toLowerCase().includes(q)
+        );
+      }
+
+      // 4. Special flags
+      if (filterSaleOnly) filtered = filtered.filter(p => p.isSale);
+      if (filterNewOnly) filtered = filtered.filter(p => p.isNew);
+      if (filterBestsellerOnly) filtered = filtered.filter(p => p.isBestSeller);
+
+      // 5. Sorting
+      if (activeSort === "price-asc") {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (activeSort === "price-desc") {
+        filtered.sort((a, b) => b.price - a.price);
+      } else if (activeSort === "rating") {
+        filtered.sort((a, b) => b.rating - a.rating);
+      } else if (activeSort === "name-asc") {
+        filtered.sort((a, b) => a.name.localeCompare(b.name));
+      } else if (activeSort === "name-desc") {
+        filtered.sort((a, b) => b.name.localeCompare(a.name));
+      }
+
+      // Update UI title
+      const titleElem = document.getElementById("shopCatalogTitle");
+      if (titleElem) {
+        titleElem.textContent = activeCategory === "All" ? "All Collections" : `${activeCategory} Collection`;
+      }
+
+      // Update Count
+      const countDisplay = document.getElementById("productCountDisplay");
+      if (countDisplay) {
+        countDisplay.innerHTML = `Showing <strong>${filtered.length}</strong> of ${PRODUCTS_DATA.length} products`;
+      }
+
+      // Update Active Tags
+      renderActiveFilterTags();
+
+      // Render Grid
+      const grid = document.getElementById("shopProductsGrid");
+      const emptyState = document.getElementById("noResultsState");
+
+      if (filtered.length === 0) {
+        if (grid) grid.style.display = "none";
+        if (emptyState) emptyState.style.display = "block";
+      } else {
+        if (grid) {
+          grid.style.display = "grid";
+          grid.innerHTML = filtered.map(p => createProductCardHtml(p)).join("");
+        }
+        if (emptyState) emptyState.style.display = "none";
+      }
+    }
+
+    function renderActiveFilterTags() {
+      const tagsContainer = document.getElementById("activeFilterTags");
+      if (!tagsContainer) return;
+
+      let chips = [];
+      if (activeCategory !== "All") {
+        chips.push(`Category: ${activeCategory} <button onclick="selectCategory('All')">&times;</button>`);
+      }
+      if (activeMaxPrice < 5000) {
+        const label = typeof formatPrice === 'function' ? formatPrice(activeMaxPrice) : '₹' + activeMaxPrice;
+        chips.push(`Under ${label} <button onclick="resetPriceFilter()">&times;</button>`);
+      }
+      if (activeSearch) {
+        chips.push(`Search: "${activeSearch}" <button onclick="resetSearchFilter()">&times;</button>`);
+      }
+      if (filterSaleOnly) {
+        chips.push(`On Sale <button onclick="document.getElementById('filterSaleOnly').click()">&times;</button>`);
+      }
+      if (filterNewOnly) {
+        chips.push(`New Arrivals <button onclick="document.getElementById('filterNewOnly').click()">&times;</button>`);
+      }
+      if (filterBestsellerOnly) {
+        chips.push(`Best Sellers <button onclick="document.getElementById('filterBestsellerOnly').click()">&times;</button>`);
+      }
+
+      tagsContainer.innerHTML = chips.map(c => `<span class="filter-chip">${c}</span>`).join("");
+    }
+
+    function resetPriceFilter() {
+      const priceSlider = document.getElementById("priceRangeInput");
+      const priceDisplay = document.getElementById("priceRangeValue");
+      activeMaxPrice = 5000;
+      if (priceSlider) priceSlider.value = 5000;
+      if (priceDisplay) priceDisplay.textContent = "₹5,000";
+      applyShopFilters();
+    }
+
+    function resetSearchFilter() {
+      const searchInput = document.getElementById("shopSearchInput");
+      activeSearch = "";
+      if (searchInput) searchInput.value = "";
+      applyShopFilters();
+    }
+  </script>
+</body>
+</html>

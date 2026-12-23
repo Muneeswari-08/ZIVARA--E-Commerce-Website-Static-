@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Wishlist — ZIVARA Fine Accessories</title>
+  <meta name="description" content="View and manage your saved luxury accessories and jewelry favorites on ZIVARA." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <aside class="announcement-bar" aria-label="Special Offers">
+    <div class="container">
+      ✨ <span>Complimentary Shipping Across India on Orders Over ₹999</span> | Code: <span class="highlight">ELEGANCE10</span>
+    </div>
+  </aside>
+
+  <!-- NAVBAR HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-wrapper" aria-label="Main Navigation">
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <a href="index.html" class="brand-logo">
+          <span class="logo-sparkle">✦</span>
+          <span>ZIVARA</span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="shop.html?category=Earrings" class="nav-link">Earrings</a></li>
+          <li><a href="shop.html?category=Necklaces" class="nav-link">Necklaces</a></li>
+          <li><a href="shop.html?category=Handbags" class="nav-link">Handbags</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-action-btn open-search-modal" title="Search accessories">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+
+          <a href="login.html" class="nav-action-btn user-nav-link" title="My Account">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </a>
+
+          <a href="wishlist.html" class="nav-action-btn" title="Saved Wishlist">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="nav-badge wishlist-count-badge" style="display: none;">0</span>
+          </a>
+
+          <a href="cart.html" class="nav-action-btn" title="Shopping Bag">
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path></svg>
+            <span class="nav-badge cart-count-badge" style="display: none;">0</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay"></div>
+  <aside class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-logo" style="font-size: 1.5rem;">
+          <span class="logo-sparkle">✦</span> ZIVARA
+        </a>
+        <button class="mobile-nav-close" style="font-size: 1.8rem; color: var(--text-muted);">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="shop.html?category=Earrings">Earrings</a>
+        <a href="shop.html?category=Necklaces">Necklaces</a>
+        <a href="shop.html?category=Rings">Rings</a>
+        <a href="shop.html?category=Bracelets">Bracelets</a>
+        <a href="shop.html?category=Handbags">Handbags</a>
+        <a href="wishlist.html">My Wishlist</a>
+        <a href="cart.html">Shopping Bag</a>
+        <a href="about.html">About ZIVARA</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div style="border-top: 1px solid var(--border-light); padding-top: 20px;">
+      <a href="login.html" class="btn btn-outline btn-block btn-sm" style="margin-bottom: 10px;">Sign In / Account</a>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal">
+    <button class="search-modal-close" aria-label="Close search">&times;</button>
+    <div class="search-modal-content">
+      <div class="search-input-wrap">
+        <input type="text" id="modalSearchInput" placeholder="Search earrings, pearls, rings, handbags..." />
+        <span class="search-submit-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </span>
+      </div>
+      <div id="modalSearchResults" class="search-results-preview"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- PAGE HEADER BANNER -->
+    <section class="shop-header-banner">
+      <div class="container">
+        <span class="section-eyebrow">Personal Favorites</span>
+        <h1 class="section-title">My Curated Wishlist</h1>
+        <p class="section-subtitle">Your private collection of desired jewelry and accessories saved for future styling.</p>
+      </div>
+    </section>
+
+    <!-- WISHLIST CONTENT -->
+    <div class="container section-spacing" style="padding-top: 0;">
+      <div id="wishlistContainer">
+        <!-- Rendered dynamically by js/wishlist.js -->
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color: #FFFFFF; margin-bottom: 16px;">
+            <span class="logo-sparkle">✦</span> ZIVARA
+          </a>
+          <p>
+            A tribute to modern femininity and timeless adornment. Elevated accessories that effortlessly transition from sunrise espresso to evening celebrations.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Boutique Categories</h4>
+          <div class="footer-links">
+            <a href="shop.html?category=Earrings">Earrings</a>
+            <a href="shop.html?category=Necklaces">Necklaces</a>
+            <a href="shop.html?category=Rings">Rings</a>
+            <a href="shop.html?category=Bracelets">Bracelets</a>
+            <a href="shop.html?category=Handbags">Handbags</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Concierge</h4>
+          <div class="footer-links">
+            <a href="about.html">About ZIVARA</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="wishlist.html">My Wishlist</a>
+            <a href="cart.html">View Shopping Bag</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Flagship Atelier</h4>
+          <p style="font-size: 0.9rem; color: #9CA3AF; line-height: 1.7; margin-bottom: 14px;">
+            742 Fifth Avenue, Luxury Quarter<br />
+            New York, NY 10022<br />
+            concierge@zivara-accessories.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ZIVARA Luxury Accessories. All Rights Reserved.</p>
+        <div class="payment-badges">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

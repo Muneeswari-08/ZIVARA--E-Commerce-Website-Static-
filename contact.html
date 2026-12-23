@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Concierge & Boutique — ZIVARA</title>
+  <meta name="description" content="Get in touch with the ZIVARA client concierge team for order inquiries, custom styling appointments, and boutique visits." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .faq-accordion {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      margin-bottom: 14px;
+      overflow: hidden;
+      transition: all var(--transition-fast);
+    }
+    .faq-item-header {
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .faq-item-header:hover {
+      color: var(--primary-gold-dark);
+    }
+    .faq-item-icon {
+      font-size: 1.2rem;
+      transition: transform var(--transition-fast);
+      color: var(--primary-gold);
+    }
+    .faq-item.active .faq-item-icon {
+      transform: rotate(45deg);
+    }
+    .faq-item-body {
+      padding: 0 24px 20px 24px;
+      display: none;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      border-top: 1px solid var(--border-light);
+      padding-top: 16px;
+    }
+    .faq-item.active .faq-item-body {
+      display: block;
+    }
+    .map-preview-card {
+      background: radial-gradient(circle at 50% 50%, #FAF7F2 0%, #EFE8DE 100%);
+      border-radius: var(--radius-md);
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border-medium);
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: 24px;
+    }
+    .map-pin {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--primary-gold);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      box-shadow: 0 8px 20px rgba(179, 143, 91, 0.4);
+      margin-bottom: 12px;
+      animation: floatUpDown 3s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <aside class="announcement-bar" aria-label="Special Offers">
+    <div class="container">
+      ✨ <span>Complimentary Shipping Across India on Orders Over ₹999</span> | Code: <span class="highlight">ELEGANCE10</span>
+    </div>
+  </aside>
+
+  <!-- NAVBAR HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-wrapper" aria-label="Main Navigation">
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <a href="index.html" class="brand-logo">
+          <span class="logo-sparkle">✦</span>
+          <span>ZIVARA</span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="shop.html?category=Earrings" class="nav-link">Earrings</a></li>
+          <li><a href="shop.html?category=Necklaces" class="nav-link">Necklaces</a></li>
+          <li><a href="shop.html?category=Handbags" class="nav-link">Handbags</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-action-btn open-search-modal" title="Search accessories">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+
+          <a href="login.html" class="nav-action-btn user-nav-link" title="My Account">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </a>
+
+          <a href="wishlist.html" class="nav-action-btn" title="Saved Wishlist">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="nav-badge wishlist-count-badge" style="display: none;">0</span>
+          </a>
+
+          <a href="cart.html" class="nav-action-btn" title="Shopping Bag">
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path></svg>
+            <span class="nav-badge cart-count-badge" style="display: none;">0</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay"></div>
+  <aside class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-logo" style="font-size: 1.5rem;">
+          <span class="logo-sparkle">✦</span> ZIVARA
+        </a>
+        <button class="mobile-nav-close" style="font-size: 1.8rem; color: var(--text-muted);">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="wishlist.html">My Wishlist</a>
+        <a href="cart.html">Shopping Bag</a>
+        <a href="about.html">About ZIVARA</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div style="border-top: 1px solid var(--border-light); padding-top: 20px;">
+      <a href="login.html" class="btn btn-outline btn-block btn-sm">Sign In / Account</a>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal">
+    <button class="search-modal-close" aria-label="Close search">&times;</button>
+    <div class="search-modal-content">
+      <div class="search-input-wrap">
+        <input type="text" id="modalSearchInput" placeholder="Search earrings, pearls, rings, handbags..." />
+      </div>
+      <div id="modalSearchResults" class="search-results-preview"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- PAGE HEADER BANNER -->
+    <section class="shop-header-banner" style="padding: 60px 0;">
+      <div class="container">
+        <span class="section-eyebrow">Client Care & Boutiques</span>
+        <h1 class="section-title">We Are Here for You</h1>
+        <p class="section-subtitle">Have a question regarding styling, dimensions, or custom gifts? Our concierge is at your service.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT DETAILS & FORM SPLIT -->
+    <section class="section-spacing" style="padding-top: 0;">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1.3fr; gap: 50px; align-items: start;">
+          
+          <!-- LEFT: BOUTIQUE INFO CARDS -->
+          <div>
+            <div class="checkout-card" style="margin-bottom: 24px;">
+              <h3 style="font-size: 1.3rem;">Boutique Inquiries</h3>
+              <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 24px;">Reach our dedicated concierge advisors directly via email, telephone, or appointment.</p>
+              
+              <div style="display: flex; gap: 16px; margin-bottom: 20px; align-items: flex-start;">
+                <div class="feature-icon-wrap" style="width: 44px; height: 44px; font-size: 1.1rem; margin: 0; flex-shrink: 0;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <h5 style="font-size: 0.95rem; margin-bottom: 2px;">Email Concierge</h5>
+                  <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">concierge@zivara-accessories.com</p>
+                  <span style="font-size: 0.75rem; color: var(--text-muted);">Responses typically within 24 business hours</span>
+                </div>
+              </div>
+
+              <div style="display: flex; gap: 16px; margin-bottom: 20px; align-items: flex-start;">
+                <div class="feature-icon-wrap" style="width: 44px; height: 44px; font-size: 1.1rem; margin: 0; flex-shrink: 0;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div>
+                  <h5 style="font-size: 0.95rem; margin-bottom: 2px;">Toll-Free Client Phone</h5>
+                  <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">+1 (800) 492-8272</p>
+                  <span style="font-size: 0.75rem; color: var(--text-muted);">Mon &ndash; Sat, 10:00 AM &ndash; 7:00 PM EST</span>
+                </div>
+              </div>
+
+              <div style="display: flex; gap: 16px; align-items: flex-start;">
+                <div class="feature-icon-wrap" style="width: 44px; height: 44px; font-size: 1.1rem; margin: 0; flex-shrink: 0;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <h5 style="font-size: 0.95rem; margin-bottom: 2px;">Flagship Salon</h5>
+                  <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">742 Fifth Avenue, Luxury Quarter, New York, NY 10022</p>
+                  <span style="font-size: 0.75rem; color: var(--text-muted);">Private appointments welcomed</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stylized Location Map Graphic -->
+            <div class="map-preview-card">
+              <div class="map-pin">✦</div>
+              <h4 style="font-size: 1.15rem; margin-bottom: 4px;">ZIVARA Fifth Avenue Boutique</h4>
+              <p style="font-size: 0.82rem; color: var(--text-muted); margin: 0;">Midtown Manhattan, New York</p>
+              <span style="display: inline-block; margin-top: 12px; font-size: 0.75rem; padding: 4px 12px; background: #FFFFFF; border-radius: 999px; border: 1px solid var(--border-medium); font-weight: 600;">
+                Walk-ins & Appointments Open
+              </span>
+            </div>
+          </div>
+
+          <!-- RIGHT: CONTACT FORM -->
+          <div class="checkout-card">
+            <h3 style="font-size: 1.4rem;">Send a Message</h3>
+            <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 24px;">Please complete the form below. We treat every note with personalized care.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="contactName">Your Name *</label>
+                  <input type="text" id="contactName" class="form-control" placeholder="e.g. Sophia Lin" required />
+                  <span class="form-error-msg">Please enter your name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail">Your Email *</label>
+                  <input type="email" id="contactEmail" class="form-control" placeholder="name@example.com" required />
+                  <span class="form-error-msg">Please enter a valid email address.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject">Subject *</label>
+                <input type="text" id="contactSubject" class="form-control" placeholder="Inquiry regarding order, sizing, or styling advice" required />
+                <span class="form-error-msg">Please specify a subject.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message *</label>
+                <textarea id="contactMessage" class="form-control" rows="5" placeholder="Share your thoughts, questions, or special requests..." required style="resize: vertical;"></textarea>
+                <span class="form-error-msg">Message must be at least 10 characters.</span>
+              </div>
+
+              <div style="background: var(--cream-bg); border-radius: 8px; padding: 12px 16px; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 24px; border: 1px solid var(--border-light);">
+                ✦ <strong>Demonstration Form:</strong> Submissions are validated and confirmed with an interactive toast notification. No external server transmission occurs.
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">
+                Transmit Message to Concierge &rarr;
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="section-spacing" style="background-color: #FFFDF9; border-top: 1px solid var(--border-light);">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Assistance & Knowledge</span>
+          <h2 class="section-title">Frequently Answered Inquiries</h2>
+          <p class="section-subtitle">Immediate answers to the most common questions regarding orders, materials, and care.</p>
+        </div>
+
+        <div class="faq-accordion">
+          <div class="faq-item active">
+            <div class="faq-item-header">
+              <span>Are ZIVARA materials hypoallergenic and water-resistant?</span>
+              <span class="faq-item-icon">&plus;</span>
+            </div>
+            <div class="faq-item-body">
+              Yes, unconditionally. All our jewelry pieces are crafted using 18K Gold Vermeil over 925 Sterling Silver or surgical grade 316L Stainless Steel with durable PVD coatings. They are 100% nickel-free, lead-free, and safe for sensitive skin.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-item-header">
+              <span>What are your worldwide delivery timeframes?</span>
+              <span class="faq-item-icon">&plus;</span>
+            </div>
+            <div class="faq-item-body">
+              Orders are packaged in signature gift boxes within 24 to 48 hours. Standard Insured Shipping takes 3&ndash;5 business days. Express White-Glove delivery arrives within 1&ndash;2 business days. Shipping is complimentary on all orders over ₹999.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-item-header">
+              <span>What is the 30-Day Happiness Guarantee return policy?</span>
+              <span class="faq-item-icon">&plus;</span>
+            </div>
+            <div class="faq-item-body">
+              We want you to be completely enchanted with your selection. If any piece does not fit your aesthetic, you may return it in unworn condition with original packaging within 30 days of receipt for an exchange or full refund.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-item-header">
+              <span>How are delicate freshwater pearls and handbags cared for?</span>
+              <span class="faq-item-icon">&plus;</span>
+            </div>
+            <div class="faq-item-body">
+              Each order includes a microfiber polishing cloth and a velvet pouch. We recommend putting on pearls after cosmetics and perfumes, and storing each item separately to preserve its brilliant mirror polish.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color: #FFFFFF; margin-bottom: 16px;">
+            <span class="logo-sparkle">✦</span> ZIVARA
+          </a>
+          <p>
+            A tribute to modern femininity and timeless adornment. Elevated accessories that effortlessly transition from sunrise espresso to evening celebrations.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Boutique Categories</h4>
+          <div class="footer-links">
+            <a href="shop.html?category=Earrings">Earrings</a>
+            <a href="shop.html?category=Necklaces">Necklaces</a>
+            <a href="shop.html?category=Rings">Rings</a>
+            <a href="shop.html?category=Bracelets">Bracelets</a>
+            <a href="shop.html?category=Handbags">Handbags</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Concierge</h4>
+          <div class="footer-links">
+            <a href="about.html">About ZIVARA</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="wishlist.html">My Wishlist</a>
+            <a href="cart.html">View Shopping Bag</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Flagship Atelier</h4>
+          <p style="font-size: 0.9rem; color: #9CA3AF; line-height: 1.7; margin-bottom: 14px;">
+            742 Fifth Avenue, Luxury Quarter<br />
+            New York, NY 10022<br />
+            concierge@zivara-accessories.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ZIVARA Luxury Accessories. All Rights Reserved.</p>
+        <div class="payment-badges">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+
+  <!-- Contact Form Controller -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("contactForm");
+      if (form) {
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+
+          const nameField = document.getElementById("contactName");
+          const emailField = document.getElementById("contactEmail");
+          const subjectField = document.getElementById("contactSubject");
+          const messageField = document.getElementById("contactMessage");
+
+          let isValid = true;
+
+          if (!nameField.value || nameField.value.trim().length < 2) {
+            nameField.classList.add("error");
+            isValid = false;
+          } else {
+            nameField.classList.remove("error");
+          }
+
+          if (!emailField.value || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailField.value.trim())) {
+            emailField.classList.add("error");
+            isValid = false;
+          } else {
+            emailField.classList.remove("error");
+          }
+
+          if (!subjectField.value || subjectField.value.trim().length < 3) {
+            subjectField.classList.add("error");
+            isValid = false;
+          } else {
+            subjectField.classList.remove("error");
+          }
+
+          if (!messageField.value || messageField.value.trim().length < 10) {
+            messageField.classList.add("error");
+            isValid = false;
+          } else {
+            messageField.classList.remove("error");
+          }
+
+          if (!isValid) return;
+
+          showToast("Message Received!", `Thank you, ${nameField.value.trim()}. Our concierge will review your message shortly. (Demonstration)`, "success");
+
+          form.reset();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

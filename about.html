@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — The Story of ZIVARA</title>
+  <meta name="description" content="Discover the origins, artisanal craftsmanship, ethical sourcing, and vision behind ZIVARA luxury fashion accessories." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <aside class="announcement-bar" aria-label="Special Offers">
+    <div class="container">
+      ✨ <span>Complimentary Shipping Across India on Orders Over ₹999</span> | Code: <span class="highlight">ELEGANCE10</span>
+    </div>
+  </aside>
+
+  <!-- NAVBAR HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-wrapper" aria-label="Main Navigation">
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <a href="index.html" class="brand-logo">
+          <span class="logo-sparkle">✦</span>
+          <span>ZIVARA</span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="shop.html?category=Earrings" class="nav-link">Earrings</a></li>
+          <li><a href="shop.html?category=Necklaces" class="nav-link">Necklaces</a></li>
+          <li><a href="shop.html?category=Handbags" class="nav-link">Handbags</a></li>
+          <li><a href="about.html" class="nav-link active">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-action-btn open-search-modal" title="Search accessories">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+
+          <a href="login.html" class="nav-action-btn user-nav-link" title="My Account">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </a>
+
+          <a href="wishlist.html" class="nav-action-btn" title="Saved Wishlist">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="nav-badge wishlist-count-badge" style="display: none;">0</span>
+          </a>
+
+          <a href="cart.html" class="nav-action-btn" title="Shopping Bag">
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path></svg>
+            <span class="nav-badge cart-count-badge" style="display: none;">0</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay"></div>
+  <aside class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <a href="index.html" class="brand-logo" style="font-size: 1.5rem;">
+          <span class="logo-sparkle">✦</span> ZIVARA
+        </a>
+        <button class="mobile-nav-close" style="font-size: 1.8rem; color: var(--text-muted);">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="wishlist.html">My Wishlist</a>
+        <a href="cart.html">Shopping Bag</a>
+        <a href="about.html">About ZIVARA</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+    <div style="border-top: 1px solid var(--border-light); padding-top: 20px;">
+      <a href="login.html" class="btn btn-outline btn-block btn-sm">Sign In / Account</a>
+    </div>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="search-modal">
+    <button class="search-modal-close" aria-label="Close search">&times;</button>
+    <div class="search-modal-content">
+      <div class="search-input-wrap">
+        <input type="text" id="modalSearchInput" placeholder="Search earrings, pearls, rings, handbags..." />
+      </div>
+      <div id="modalSearchResults" class="search-results-preview"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO HEADER -->
+    <section class="shop-header-banner" style="padding: 70px 0;">
+      <div class="container">
+        <span class="section-eyebrow">Our Atelier Heritage</span>
+        <h1 class="section-title">The Essence of ZIVARA</h1>
+        <p class="section-subtitle" style="max-width: 620px; margin: 0 auto;">Crafted with grace, worn with quiet confidence. Redefining modern luxury accessories through sustainable materials and timeless silhouettes.</p>
+      </div>
+    </section>
+
+    <!-- BRAND STORY SECTION -->
+    <section class="section-spacing">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+          <div>
+            <span class="section-eyebrow">Our Inception</span>
+            <h2 style="font-size: 2.3rem; margin-bottom: 20px; line-height: 1.25;">Born from a Passion for <span style="font-style: italic; color: var(--primary-gold-dark);">Everyday Luxury</span></h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-bottom: 18px;">
+              Founded with a singular vision, ZIVARA began with a simple question: Why should exquisite jewelry and artisanal accessories be preserved only for grand galas and once-in-a-lifetime events?
+            </p>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-bottom: 24px;">
+              We believe true elegance lives in the cadence of the everyday — the morning espresso poured into sunlit porcelain, the handwritten note, the effortless glimmer of a baroque pearl earring swaying softly as you turn to greet a friend.
+            </p>
+            <div style="display: flex; gap: 30px; border-top: 1px solid var(--border-light); padding-top: 24px;">
+              <div>
+                <h3 style="font-size: 2rem; color: var(--primary-gold-dark); margin-bottom: 4px;">50,000+</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Pieces Adorning Clients Worldwide</p>
+              </div>
+              <div>
+                <h3 style="font-size: 2rem; color: var(--primary-gold-dark); margin-bottom: 4px;">100%</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Recycled Precious Metals & Eco-Packaging</p>
+              </div>
+              <div>
+                <h3 style="font-size: 2rem; color: var(--primary-gold-dark); margin-bottom: 4px;">99.8%</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Client Delight & Five-Star Ratings</p>
+              </div>
+            </div>
+          </div>
+          <div style="position: relative;">
+            <div style="border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg); border: 8px solid #FFFFFF;">
+              <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80" alt="ZIVARA Fine Jewelry Studio" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSION & VISION SECTION -->
+    <section class="section-spacing" style="background-color: #FFFDF9; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Guiding Principles</span>
+          <h2 class="section-title">Our Vision & Commitment</h2>
+          <p class="section-subtitle">The four cornerstones that guide every design, sketch, and polished piece leaving our studio.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon-wrap">✦</div>
+            <h4>Artisanal Integrity</h4>
+            <p>Every piece is cast in limited quantities with hand-selected genuine freshwater pearls and diamond-cut stones.</p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon-wrap">🌿</div>
+            <h4>Conscious Sourcing</h4>
+            <p>We work exclusively with certified carbon-neutral suppliers and ethical conflict-free gemstone partners.</p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon-wrap">🕊️</div>
+            <h4>Accessible Prestige</h4>
+            <p>By eliminating traditional wholesale markups, we deliver fine jeweler craftsmanship directly to our patrons.</p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon-wrap">💎</div>
+            <h4>Lifetime Companionship</h4>
+            <p>Our accessories are treated with tarnish-resistant PVD and hypoallergenic coatings designed for longevity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATELIER SPOTLIGHT -->
+    <section class="section-spacing">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: center;">
+          <div style="border-radius: 200px 200px 24px 24px; overflow: hidden; box-shadow: var(--shadow-md); border: 8px solid #FFFFFF;">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="Creative Director Atelier" />
+          </div>
+          <div>
+            <span class="section-eyebrow">The Atelier</span>
+            <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Designed in New York, Handcrafted with Care</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 20px;">
+              "Jewelry is never merely metal and stone; it is personal architecture for the spirit. When a woman wears a piece that resonates with her inherent beauty, her entire posture shifts."
+            </p>
+            <p style="font-style: italic; color: var(--primary-gold-dark); font-weight: 600; margin-bottom: 28px;">
+              — Genevieve Laurent, Creative Director & Co-Founder
+            </p>
+            <a href="shop.html" class="btn btn-primary">Experience the Collections &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" style="color: #FFFFFF; margin-bottom: 16px;">
+            <span class="logo-sparkle">✦</span> ZIVARA
+          </a>
+          <p>
+            A tribute to modern femininity and timeless adornment. Elevated accessories that effortlessly transition from sunrise espresso to evening celebrations.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Boutique Categories</h4>
+          <div class="footer-links">
+            <a href="shop.html?category=Earrings">Earrings</a>
+            <a href="shop.html?category=Necklaces">Necklaces</a>
+            <a href="shop.html?category=Rings">Rings</a>
+            <a href="shop.html?category=Bracelets">Bracelets</a>
+            <a href="shop.html?category=Handbags">Handbags</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Concierge</h4>
+          <div class="footer-links">
+            <a href="about.html">About ZIVARA</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="wishlist.html">My Wishlist</a>
+            <a href="cart.html">View Shopping Bag</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Flagship Atelier</h4>
+          <p style="font-size: 0.9rem; color: #9CA3AF; line-height: 1.7; margin-bottom: 14px;">
+            742 Fifth Avenue, Luxury Quarter<br />
+            New York, NY 10022<br />
+            concierge@zivara-accessories.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ZIVARA Luxury Accessories. All Rights Reserved.</p>
+        <div class="payment-badges">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
