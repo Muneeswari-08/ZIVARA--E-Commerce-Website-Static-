@@ -2,7 +2,6 @@
 
 A responsive frontend e-commerce storefront for a fashion accessories brand, built with **HTML5, CSS3, and Vanilla JavaScript**.
 
-> **Live Demo:** *(Add your GitHub Pages link here once deployed)*
 
 ---
 
